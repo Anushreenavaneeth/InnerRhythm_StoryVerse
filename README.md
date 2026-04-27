@@ -114,5 +114,3 @@ __pycache__/
 dist/
 .vscode/
 ```
-
-Do not upload your real API key to GitHub.
